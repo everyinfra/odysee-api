@@ -1,10 +1,14 @@
 # Odysee API
 
+> **This repo has moved to [video-music-scraper-api/odysee](https://github.com/everyinfra/video-music-scraper-api/tree/main/odysee).** It is archived and no longer updated.
+>
+> **已并入 [video-music-scraper-api/odysee](https://github.com/everyinfra/video-music-scraper-api/tree/main/odysee)**，这个仓不再更新。
+
 [English](#english) · [中文](#中文)
 
 ## English
 
-This repo reads public Odysee data with Python or curl. You can search videos by keyword and read the content under a tag and what is trending. You need one EveryInfra API key. You do not need an Odysee account or cookie. The same API also works as an MCP tool in Claude and Cursor. Billing is per call: these 3 capabilities cost $1.39 per 1,000 calls (about $0.0014 per call). Failed calls and empty results are not charged. The EveryInfra Odysee API has 4 capabilities, all listed on the platform page: <https://everyinfra.com/en/odysee-api?utm_source=github&utm_medium=example_repo&utm_campaign=odysee-api&utm_content=en_intro>
+This repo reads public Odysee data with Python or curl. You can search videos by keyword and read the content under a tag and what is trending. You need one EveryInfra API key. You do not need an Odysee account or cookie. The same API also works as an MCP tool in Claude and Cursor. Billing is per call: these 3 capabilities cost $1.39 per 1,000 calls (about $0.0014 per call). Failed calls are not charged. The EveryInfra Odysee API has 4 capabilities, all listed on the platform page: <https://everyinfra.com/en/odysee-api?utm_source=github&utm_medium=example_repo&utm_campaign=odysee-api&utm_content=en_intro>
 
 ### Quick start
 
@@ -68,10 +72,9 @@ Custom connectors in Claude on the web and desktop, and ChatGPT, accept only a U
 | `tag` | $1.39 |
 | `trending` | $1.39 |
 
-- Billing is per call, about $0.0014 each. Failed calls, empty results, parameter errors, and authentication failures are not charged.
+- Billing is per call, about $0.0014 each. Failed calls, parameter errors, and authentication failures are not charged.
 - `search` is billed by the rows you ask for: every 20 rows count as one call, and blocks that come back with no rows are not charged.
 - `trending` is billed by the rows you ask for: every 20 rows count as one call, and blocks that come back with no rows are not charged.
-- A new account gets a $1 trial allowance, valid for 24 hours. No credit card is needed. How to claim it: <https://everyinfra.com/en/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=odysee-api&utm_content=en_pricing>
 - Prices for the 1 other Odysee capability are on the platform page: <https://everyinfra.com/en/odysee-api?utm_source=github&utm_medium=example_repo&utm_campaign=odysee-api&utm_content=en_pricing>
 
 ### Fields
@@ -148,7 +151,7 @@ No. Send the `Authorization: Bearer` header with your API key. The request body 
 
 **How much does it cost? Are failed calls charged? Is there a free allowance?**
 
-Billing is per call, from $1.39 per 1,000 calls. Failed calls, empty results, parameter errors, and authentication failures are not charged. A new account gets a $1 trial allowance, valid for 24 hours. No credit card is needed. How to claim it: <https://everyinfra.com/en/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=odysee-api&utm_content=en_faq>
+Billing is per call, from $1.39 per 1,000 calls. Failed calls, parameter errors, and authentication failures are not charged.
 
 **Can I connect the Odysee API to Claude or Cursor?**
 
@@ -181,7 +184,7 @@ Before release, we ran the 3 commands in Quick start against the live API with t
 
 ## 中文
 
-本仓库用 Python 或 curl 读 Odysee 公开数据：按关键词搜视频，读标签下的内容和平台热门。只需一把 EveryInfra API Key，不用 Odysee 账号和 Cookie，也能作为 MCP 工具接进 Claude、Cursor。按调用次数计费，这 3 个能力每千次 $1.39（每次约 $0.0014），失败和空结果不收费。Odysee 共 4 个能力：<https://everyinfra.com/odysee-api?utm_source=github&utm_medium=example_repo&utm_campaign=odysee-api&utm_content=zh_intro>
+本仓库用 Python 或 curl 读 Odysee 公开数据：按关键词搜视频，读标签下的内容和平台热门。只需一把 EveryInfra API Key，不用 Odysee 账号和 Cookie，也能作为 MCP 工具接进 Claude、Cursor。按调用次数计费，这 3 个能力每千次 $1.39（每次约 $0.0014），失败不收费。Odysee 共 4 个能力：<https://everyinfra.com/odysee-api?utm_source=github&utm_medium=example_repo&utm_campaign=odysee-api&utm_content=zh_intro>
 
 ### 快速开始
 
@@ -245,10 +248,9 @@ Claude 网页版和桌面版的自定义连接器、ChatGPT 只能填网址：�
 | 标签内容 | `tag` | $1.39 |
 | 热榜 | `trending` | $1.39 |
 
-- 按调用次数计费，每次约 $0.0014；失败、空结果、参数错误和鉴权失败都不收费。
+- 按调用次数计费，每次约 $0.0014；失败、参数错误和鉴权失败都不收费。
 - `search` 按要的条数计费，每 20 条算一次调用，没返回数据的部分不收费。
 - `trending` 按要的条数计费，每 20 条算一次调用，没返回数据的部分不收费。
-- 新账号有 $1 试用额度，24 小时内有效，不用信用卡，领取方式见 <https://everyinfra.com/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=odysee-api&utm_content=zh_pricing>
 - Odysee 其他 1 个能力的单价见平台页 <https://everyinfra.com/odysee-api?utm_source=github&utm_medium=example_repo&utm_campaign=odysee-api&utm_content=zh_pricing>
 
 ### 返回字段
@@ -325,7 +327,7 @@ Claude 网页版和桌面版的自定义连接器、ChatGPT 只能填网址：�
 
 **怎么收费？失败了收不收钱？有免费额度吗？**
 
-按调用次数计费，每千次 $1.39 起。失败、空结果、参数错误和鉴权失败都不收费。新账号有 $1 试用额度，24 小时内有效，不用信用卡，领取方式见定价页 <https://everyinfra.com/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=odysee-api&utm_content=zh_faq>
+按调用次数计费，每千次 $1.39 起。失败、参数错误和鉴权失败都不收费。
 
 **能把 Odysee 接口接进 Claude、Cursor 吗？**
 
